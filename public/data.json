@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "country": "India",
+    "playerType": "Batsman",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 2400000,
+    "imgUrl": "https://www.espncricinfo.com/db/PICTURES/CMS/263800/263829.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Rohit Sharma",
+    "country": "India",
+    "playerType": "Batsman",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off-break",
+    "price": 1800000,
+    "imgUrl": "https://www.espncricinfo.com/db/PICTURES/CMS/263800/263830.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "playerType": "Batsman",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 1600000,
+    "imgUrl": "https://www.espncricinfo.com/db/PICTURES/CMS/263800/263831.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "playerType": "Bowler",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 1700000,
+    "imgUrl": "https://www.espncricinfo.com/db/PICTURES/CMS/263800/263832.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Pat Cummins",
+    "country": "Australia",
+    "playerType": "Bowler",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 2000000,
+    "imgUrl": "https://www.espncricinfo.com/db/PICTURES/CMS/263800/263833.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Ben Stokes",
+    "country": "England",
+    "playerType": "All-rounder",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 2100000,
+    "imgUrl": "https://www.espncricinfo.com/db/PICTURES/CMS/263800/263834.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "playerType": "All-rounder",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm orthodox spin",
+    "price": 1200000,
+    "imgUrl": "https://www.espncricinfo.com/db/PICTURES/CMS/263800/263835.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Mitchell Starc",
+    "country": "Australia",
+    "playerType": "Bowler",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "price": 1950000,
+    "imgUrl": "https://www.espncricinfo.com/db/PICTURES/CMS/263800/263836.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Rashid Khan",
+    "country": "Afghanistan",
+    "playerType": "Bowler",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm leg-spin",
+    "price": 1500000,
+    "imgUrl": "https://www.espncricinfo.com/db/PICTURES/CMS/263800/263837.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "playerType": "Batsman",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off-break",
+    "price": 1400000,
+    "imgUrl": "https://www.espncricinfo.com/db/PICTURES/CMS/263800/263838.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Quinton de Kock",
+    "country": "South Africa",
+    "playerType": "Batsman",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 1300000,
+    "imgUrl": "https://www.espncricinfo.com/db/PICTURES/CMS/263800/263839.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Suryakumar Yadav",
+    "country": "India",
+    "playerType": "Batsman",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 1900000,
+    "imgUrl": "https://www.espncricinfo.com/db/PICTURES/CMS/263800/263840.jpg"
+  }
+]

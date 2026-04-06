@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+#root{
+    font-family: 'Sora';
+}
+body{
+    background-color: rgba(235, 235, 235, 0.767);
+}
+html{
+  scroll-behavior: smooth;
+}
+
+.glass {
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,0.72) 0%,
+    rgba(240, 248, 255, 0.159) 40%,
+    rgba(225,240,255,0.45) 100%
+  );
+}
+/* .glassButton{
+  transition: all 0.5s cubic-bezier(0, -0.17, 0, 1.61);
+}
+.glassButton:hover{
+  transform: scale(1.1);
+} */
